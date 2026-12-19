@@ -53,6 +53,7 @@
 
 - [DIY Drones Blog](https://diydrones.com/profiles/blog/list): A blog covering news, tutorials, and projects related to DIY drones.
 - [DroneLife](https://dronelife.com/): A blog providing news, reviews, and analysis of the drone industry.
+- [DroneNews](https://www.dronenews.org/): A news site about drones and robots doing real work, with links to the reports behind every story.
 - [sUAS News](https://www.suasnews.com/): A blog focusing on the latest developments and trends in the unmanned aviation systems industry.
 
 ## Podcasts
