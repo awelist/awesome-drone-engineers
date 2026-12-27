@@ -69,6 +69,7 @@
 
 - [Dronecode SDK](https://sdk.dronecode.org/): A software development kit (SDK) for drone application development.
 - [Dronology](https://www.dronology.io/): An open-source framework for collaborative drone missions and swarm management.
+- [Hudhud](https://github.com/farsecpk/hudhud): An open-source, offline analyser that checks PX4, ArduPilot and MAVLink flight logs for signs of GNSS spoofing, jamming and command-link attacks.
 - [ROS (Robot Operating System)](https://www.ros.org/): A flexible framework for writing robot software, widely used in drone development.
 
 ## Open Source Projects
