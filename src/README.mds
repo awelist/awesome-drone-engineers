@@ -34,6 +34,7 @@ toc = auto
     | - [DIY Drones Blog](https://diydrones.com/profiles/blog/list): A blog covering news, tutorials, and projects related to DIY drones.
     | - [DroneLife](https://dronelife.com/): A blog providing news, reviews, and analysis of the drone industry.
     | - [sUAS News](https://www.suasnews.com/): A blog focusing on the latest developments and trends in the unmanned aviation systems industry.
+    | - [Low Altitude](https://www.lowaltitude.dev/): Programming-focused articles and guides on UAV telemetry, logs, and flight software.
   }
 
   section "Podcasts" {
@@ -50,12 +51,17 @@ toc = auto
     | - [Dronecode SDK](https://sdk.dronecode.org/): A software development kit (SDK) for drone application development.
     | - [Dronology](https://www.dronology.io/): An open-source framework for collaborative drone missions and swarm management.
     | - [ROS (Robot Operating System)](https://www.ros.org/): A flexible framework for writing robot software, widely used in drone development.
+    | - [paramc](https://github.com/mealadev/paramc): Declarative UAV parameter compiler and validator for ArduPilot and PX4 workflows.
+    | - [uloghaul](https://github.com/mealadev/uloghaul): Automated MAVLink FTP flight log downloader and ingest daemon for PX4 and ArduPilot.
+    | - [flightcheck](https://github.com/mealadev/flightcheck): Automated post-flight health checks for vibration, EKF innovations, and voltage sag.
   }
 
   section "Open Source Projects" {
     | - [ArduPilot](https://github.com/ArduPilot/ardupilot): An open-source autopilot system for drones.
     | - [PX4 Autopilot](https://github.com/PX4/PX4-Autopilot): An open-source flight control system for drones.
     | - [OpenDroneMap](https://github.com/OpenDroneMap/OpenDroneMap): An open-source toolkit for processing drone imagery into maps, models, and point clouds.
+    | - [FlightLang](https://github.com/flightlang/flightlang): Domain-specific language for UAV missions with finite state machines.
+    | - [Meala](https://github.com/mealadev/meala): Open-source UAV telemetry normalization and flight-log analysis tooling.
   }
 
   section "Job Boards" {
