@@ -54,6 +54,7 @@ toc = auto
     | - [paramc](https://github.com/mealadev/paramc): Declarative UAV parameter compiler and validator for ArduPilot and PX4 workflows.
     | - [uloghaul](https://github.com/mealadev/uloghaul): Automated MAVLink FTP flight log downloader and ingest daemon for PX4 and ArduPilot.
     | - [flightcheck](https://github.com/mealadev/flightcheck): Automated post-flight health checks for vibration, EKF innovations, and voltage sag.
+    | - [NomyParts open data](https://www.nomyparts.com/data/) – Open CC BY 4.0 dataset of drone and eVTOL components with sourced SI-unit specifications, CSV/JSON downloads, and a read-only MCP server.
   }
 
   section "Open Source Projects" {
